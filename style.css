@@ -1,0 +1,322 @@
+/*
+ Magic Rainbow - Main Stylesheet
+ Now in alphabetical order for easy access; please keep it that way! :-D
+*/
+
+a {
+    color: #126c9f;
+    border: none;
+    text-decoration: none;
+}
+
+a.button-link {
+    color: #FFF;
+}
+
+body {
+    background: #FFBF10;
+    font-family: 'Roboto', sans-serif;
+}
+
+.content {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+    max-width: 99%;
+    width: 700px;
+}
+
+.content-card {
+    background: #eadbf4;
+    border-radius: 1px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+    display: block;
+    margin: 0px;
+    margin-bottom: 10px;
+    padding-bottom: 15px;
+    padding-top: 20px;
+    width: 100%;
+}
+
+.bargain-card {
+    background: #FFD8D8;
+    border-radius: 1px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+    display: block;
+    margin: 0px;
+    margin-bottom: 10px;
+    padding-bottom: 15px;
+    padding-top: 20px;
+    width: 100%;
+}
+
+.fb {
+    margin-left: 15px;
+    margin-top: 15px;
+    width: 136px;
+}
+
+.footer {
+    color: #b39238;
+    display: block;
+    margin-bottom: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+    text-align: center;
+    width: 400px;
+}
+
+.generic-title {
+    color: #FFF;
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: 0px 0px 5px rgba(0,0,0,0.8);
+}
+
+h1 {
+    font-size: 24px;
+}
+
+h2 {
+    font-size: 18px;
+    font-style: italic;
+    font-weight: normal;
+    margin-top: 20px;
+}
+
+h1, h2 {
+    margin-bottom: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 0;
+}
+
+.header-card {
+    background: #f7f4f4;
+    background: -moz-linear-gradient(top, #f7f4f4 0%, #e5e5e5 100%);
+    background: -ms-linear-gradient(top, #f7f4f4 0%,#e5e5e5 100%);
+    background: -o-linear-gradient(top, #f7f4f4 0%,#e5e5e5 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#f7f4f4), color-stop(100%,#e5e5e5));
+    background: -webkit-linear-gradient(top, #f7f4f4 0%,#e5e5e5 100%);
+    background: linear-gradient(to bottom, #f7f4f4 0%,#e5e5e5 100%);
+    border-radius: 2px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+    color: #8c8c8c;
+    display: block;
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#f7f4f4', endColorstr='#e5e5e5',GradientType=0 );
+    font-size: 14px;
+    margin: 0px;
+    margin-bottom: 10px;
+    padding-bottom: 1px;
+    padding-top: 1px;
+    text-align: center;
+    width: 100%;
+}
+
+.header-image {
+    margin: 0px;
+    margin-bottom: -4px;
+    max-width: 100%;
+    width: 700px;
+}
+
+.header-item {
+    color: #8C8C8C;
+}
+
+.header-item:hover {
+    text-decoration: underline;
+}
+
+img {
+    width: 100%;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+.index-title {
+    margin-bottom: 40px;
+    margin-left: 25px;
+    margin-right: 25px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+li {
+    margin-left: 0;
+}
+
+p, ul {
+    color: #646464;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.3em;
+    margin-bottom: 10px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 0;
+}
+
+.product-card {
+    border-radius: 1px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+    display: inline-block;
+    max-height: 200px;
+    margin: 0px;
+    margin-bottom: 10px;
+    padding: 0;
+    width: 100%;
+}
+
+.product-list {
+    display: block;
+    float: left;
+    font-size: 17px;
+    line-height: 1.5em;
+    margin-left: 0;
+    margin-top: 20px;
+}
+
+.product-title {
+    display: inline-block;
+    float: left;
+    line-height: 200px;
+    margin-left: 20px;
+    vertical-align: middle;
+    width: 150px;
+}
+
+.purchase-button {
+    background: #6254b8;
+    border-radius: 3px;
+    color: #FFF;
+    display: inline-block;
+    font-family: "Futura", sans-serif;
+    font-size: 11px;
+    font-weight: lighter;
+    margin-left: 10px;
+    margin-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    text-shadow: 0px 1px 2px rgba(0, 0, 0, 0.7);
+    text-transform: uppercase;
+}
+
+.purchase-button:hover {
+    background: #7b6fc4;
+}
+
+span {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+ul {
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+/*Colours*/
+
+.blue {
+    background: #D5EFE4;
+    background-image: url('img/seat-gradient.png');
+    background-repeat: no-repeat;
+}
+
+.cyan {
+    background: #D5EFE4;
+    background-image: url('img/garage-gradient.png');
+    background-repeat: no-repeat;
+}
+
+.green {
+    background: #E8F3C9;
+    background-image: url('img/table-gradient.png');
+    background-repeat: no-repeat;
+}
+
+.pink {
+    background-color: #FFD8D8;
+    background-image: url('img/indoor-gradient.png');
+    background-repeat: no-repeat;
+}
+
+.purple {
+    background: #EBDCFD;
+    background-image: url('img/playground-gradient.png');
+    background-repeat: no-repeat;
+}
+
+.red {
+    background-color: #FFD8D8;
+    background-image: url('img/sandpit-gradient.png');
+    background-repeat: no-repeat;
+}
+
+.yellow {
+    background: #FFF7CC;
+    background-image: url('img/outdoor-gradient.png');
+    background-repeat: no-repeat;
+}
+
+/*
+ Pop-up menus
+ Thanks to Inspirational Pixels:
+ inspirationalpixels.com/tutorials/creating-a-dropdown-menu-with-html-css
+*/
+
+.menu li {
+    margin: 0px;
+    list-style: none;
+}
+
+.menu li:hover .sub-menu {
+    opacity: 1;
+    z-index: 1;
+}
+
+.menu > ul > li {
+    
+    display: inline-block;
+    font-size:14px;
+    line-height: 2em;
+    padding-left: 20px;
+    padding-right: 20px;
+    position: relative;
+}
+
+.menu > ul > li > a {
+    display: inline-block;
+}
+
+.sub-menu {
+    background: #f7f4f4;
+    background: -moz-linear-gradient(top, #f7f4f4 0%, #e5e5e5 100%);
+    background: -ms-linear-gradient(top, #f7f4f4 0%,#e5e5e5 100%);
+    background: -o-linear-gradient(top, #f7f4f4 0%,#e5e5e5 100%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#f7f4f4), color-stop(100%,#e5e5e5));
+    background: -webkit-linear-gradient(top, #f7f4f4 0%,#e5e5e5 100%);
+    background: linear-gradient(to bottom, #f7f4f4 0%,#e5e5e5 100%);
+    border-radius: 3px;
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+    left: 0px;
+    opacity: 0;
+    padding: 10px;
+    position: absolute;
+    top: 50%;
+    transition: opacity linear 0s;
+    width: 200px;
+    z-index: -1;
+}
+
+.sub-menu li {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+    text-align: left;
+}
